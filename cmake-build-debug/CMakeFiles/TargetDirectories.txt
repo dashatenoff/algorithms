@@ -1,0 +1,3 @@
+C:/МИФИ/Алгоритмы/cmake-build-debug/CMakeFiles/4_1.dir
+C:/МИФИ/Алгоритмы/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/МИФИ/Алгоритмы/cmake-build-debug/CMakeFiles/rebuild_cache.dir
